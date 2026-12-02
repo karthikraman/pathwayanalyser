@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "PathwayAnalyser"
+type: software
+abstract: "An early open-source command-line tool (2006–2008) for flux balance analysis and gene-deletion studies of SBML metabolic models, with MoMA for predicting how mutants adjust their fluxes."
+authors:
+  - given-names: "Karthik"
+    family-names: "Raman"
+  - given-names: "Nagasuma"
+    family-names: "Chandra"
+repository-code: "https://github.com/karthikraman/PathwayAnalyser"
+url: "https://ramanlab.github.io/software/pathwayanalyser/"
+license: GPL-2.0-or-later
+preferred-citation:
+  type: article
+  title: "PathwayAnalyser: A Systems Biology Tool for Flux Analysis of Metabolic Pathways"
+  authors:
+    - given-names: "Karthik"
+      family-names: "Raman"
+    - given-names: "Nagasuma"
+      family-names: "Chandra"
+  journal: "Nature Precedings"
+  year: 2008
+  doi: "10.1038/npre.2008.1868.1"
+
